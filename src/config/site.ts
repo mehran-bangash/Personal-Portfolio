@@ -3,7 +3,7 @@ import type {
   Project, ProjectFilter, Experience, Certification,
   CertStat, Service, GithubStat, ContactInfo, SocialLink,
 } from "@/types";
-
+ 
 // ============================================================
 // SITE CONFIG
 // ============================================================
@@ -23,7 +23,7 @@ export const siteConfig: SiteConfig = {
     "Cross Platform", "TensorFlow Lite", "Firebase", "Islamabad Pakistan",
   ],
 };
-
+ 
 // ============================================================
 // NAVIGATION
 // ============================================================
@@ -38,7 +38,7 @@ export const navItems: NavItem[] = [
   { label: "Experience", href: "#experience" },
   { label: "Contact", href: "#contact" },
 ];
-
+ 
 // ============================================================
 // HERO
 // ============================================================
@@ -48,14 +48,14 @@ export const heroTypingPhrases = [
   "Mobile Architect",
   "Cross-Platform Engineer",
 ];
-
+ 
+// 3 manual stats only — "Projects Shipped" is fetched from GitHub API in HeroSection.tsx
 export const heroStats: HeroStat[] = [
-  { value: "2+", label: "Years Experience", numericTarget: 2, suffix: "+" },
-  { value: "5+", label: "Projects Shipped", numericTarget: 5, suffix: "+" },
-  { value: "95%", label: "Process Improvement" },
+  { value: "2+",     label: "Years Experience",    numericTarget: 2,  suffix: "+" },
+  { value: "95%",    label: "Process Improvement", numericTarget: 95, suffix: "%" },
   { value: "<100ms", label: "AI Inference Speed" },
 ];
-
+ 
 // ============================================================
 // SKILLS
 // ============================================================
@@ -96,7 +96,7 @@ export const skillCategories: SkillCategory[] = [
     skills: ["HTML / CSS", "JavaScript", "Cloudinary API"],
   },
 ];
-
+ 
 // ============================================================
 // PROJECTS
 // ============================================================
@@ -106,7 +106,7 @@ export const projectFilters: ProjectFilter[] = [
   { id: "ai", label: "AI & ML" },
   { id: "fullstack", label: "Full Stack" },
 ];
-
+ 
 export const projects: Project[] = [
   {
     id: "ecoventure",
@@ -177,7 +177,7 @@ export const projects: Project[] = [
     accentColor: "#ef4444",
   },
 ];
-
+ 
 // ============================================================
 // EXPERIENCE
 // ============================================================
@@ -213,7 +213,7 @@ export const experiences: Experience[] = [
     accentColor: "#6366f1",
   },
 ];
-
+ 
 // ============================================================
 // CERTIFICATIONS
 // ============================================================
@@ -223,7 +223,7 @@ export const certStats: CertStat[] = [
   { value: "2", label: "Tech Domains", icon: "star" },
   { value: "100%", label: "Mobile Focus", icon: "check-circle" },
 ];
-
+ 
 export const certifications: Certification[] = [
   {
     id: "flutter",
@@ -259,7 +259,7 @@ export const certifications: Certification[] = [
     iconBg: "linear-gradient(135deg, #10b981, #059669)",
   },
 ];
-
+ 
 // ============================================================
 // SERVICES
 // ============================================================
@@ -301,19 +301,19 @@ export const services: Service[] = [
     icon: "layers",
   },
 ];
-
+ 
 // ============================================================
-// GITHUB
+// GITHUB — all manual values (no API)
 // ============================================================
 export const githubStats: GithubStat[] = [
-  { label: "Stars Earned", value: 4, icon: "star", color: "#f59e0b" },
-  { label: "Repositories", value: 10, icon: "git-branch", color: "#06b6d4" },
-  { label: "Total Forks", value: 0, icon: "git-fork", color: "#10b981" },
-  { label: "Followers", value: 5, icon: "users", color: "#8b5cf6" },
-  { label: "Following", value: 8, icon: "trending-up", color: "#ef4444" },
-  { label: "Days Active", value: 365, icon: "calendar", color: "#6366f1" },
+  { label: "Stars Earned", value: 4,   icon: "star",         color: "#f59e0b" },
+  { label: "Repositories", value: 18,  icon: "git-branch",   color: "#06b6d4" },
+  { label: "Total Forks",  value: 2,   icon: "git-fork",     color: "#10b981" },
+  { label: "Followers",    value: 2,   icon: "users",        color: "#8b5cf6" },
+  { label: "Following",    value: 3,   icon: "trending-up",  color: "#ef4444" },
+  { label: "Days Active",  value: 341, icon: "calendar",     color: "#6366f1" },
 ];
-
+ 
 // ============================================================
 // CONTACT
 // ============================================================
@@ -348,13 +348,13 @@ export const contactInfo: ContactInfo[] = [
     href: "https://linkedin.com/in/mehran-ali-bangash",
   },
 ];
-
+ 
 export const socialLinks: SocialLink[] = [
   { name: "GitHub", href: "https://github.com/mehran-bangash", icon: "github" },
   { name: "LinkedIn", href: "https://linkedin.com/in/mehran-ali-bangash", icon: "linkedin" },
   { name: "Email", href: "mailto:mehranbangash46@gmail.com", icon: "mail" },
 ];
-
+ 
 // ============================================================
 // FOOTER QUICK LINKS
 // ============================================================

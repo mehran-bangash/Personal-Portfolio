@@ -19,6 +19,13 @@ export function ExperienceSection() {
       <div className="container-custom relative z-10" ref={ref}>
         <SectionHeader label="Career" title="Professional" highlight="Experience" />
 
+        <div className="text-center mb-12">
+          <p className="text-lg text-slate-300 leading-relaxed max-w-2xl mx-auto">
+            With 2 years of experience in Flutter development and AI/ML integration, I've worked on production applications, 
+            automated processes, and delivered scalable solutions across mobile and cross-platform projects.
+          </p>
+        </div>
+
         <div className="relative max-w-3xl mx-auto">
           {/* Vertical timeline line */}
           <motion.div

@@ -26,9 +26,9 @@ export async function getGitHubStats(): Promise<GitHubStats> {
   }
 
   const profileResponse = await fetch(`${GITHUB_API_URL}/users/${encodeURIComponent(username)}`, {
-    headers,
-    next: { revalidate: 3600 },
-  });
+  headers,
+  next: { revalidate: 300 }, // ← change from 3600 to 300
+});
 
   const profileJson = await profileResponse.json();
 
@@ -53,7 +53,7 @@ export async function getGitHubStats(): Promise<GitHubStats> {
       `${GITHUB_API_URL}/users/${encodeURIComponent(username)}/repos?per_page=100&page=${page}`,
       {
         headers,
-        next: { revalidate: 3600 },
+        next: { revalidate: 300 },
       }
     );
 
