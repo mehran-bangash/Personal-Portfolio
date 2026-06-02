@@ -137,6 +137,19 @@ export const projects: Project[] = [
     icon: "🧠",
     accentColor: "#8b5cf6",
   },
+{
+    id: "universal-fake-news-detector",
+    name: "Universal Fake News Detector",
+    category: "ai",
+    badge: "AI & ML",
+    description:
+      "A production-grade, universal text classification pipeline utilizing an LSTM architecture combined with Stanford's Pre-trained GloVe Embeddings. It eliminates traditional dataset source biases to achieve a robust 94.7% validation accuracy. Designed to correctly classify linguistic structures across both international corporate news and highly localized regional accident headlines.",
+    tags: ["Python", "TensorFlow", "NLP", "GloVe Embeddings", "LSTM", "Git LFS"],
+    featured: true,
+    githubUrl: "https://github.com/mehran-bangash/fake-news-detector",
+    icon: "📰",
+    accentColor: "#3b82f6",
+  },
   {
     id: "sartaj",
     name: "Sartaj Inventory",
